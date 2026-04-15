@@ -6,15 +6,15 @@ This project is an end-to-end data engineering and analytics pipeline simulating
 The Goal: To identify revenue leakage and operational bottlenecks caused by flight delays and sub-optimal load factors.
 
 ## Architecture & Tech Stack
-* Data Generation:** Python (`Faker`, `pandas`) simulating 1,000+ realistic flight records.
-* Cloud Data Warehouse:** Snowflake (handling storage and SQL-based metric transformations).
-* Orchestration:** Apache Airflow (Automated daily ETL jobs).
-* Data Visualization:** Power BI (Executive dashboard).
+* Data Generation: Python (`Faker`, `pandas`) simulating 1,000+ realistic flight records.
+* Cloud Data Warehouse: Snowflake (handling storage and SQL-based metric transformations).
+* Orchestration: Apache Airflow (Automated daily ETL jobs).
+* Data Visualization: Power BI (Executive dashboard).
 
 ## Key Business Insights Discovered
-1.  The JFK Bottleneck:** The DXB-JFK route generates the highest gross revenue ($3.1M) but suffers from a critical 72-minute average delay, risking long-term customer retention.
-2.  Fleet Efficiency:** A380 aircraft consistently maintain a 15% higher load factor on long-haul routes (SYD, LHR) compared to B777s, indicating a strong preference or better algorithmic pricing on those routes.
-3.  Profitability Threshold:** Flights operating below a 75% load factor with delays exceeding 45 minutes enter a net-negative margin, heavily impacting daily profitability.
+1.  The JFK Bottleneck: The DXB-LHR route generates the highest gross revenue ($54M) but suffers from a critical 60-minute average delay, risking long-term customer retention.
+2.  Fleet Efficiency:A380 aircraft consistently maintain a 15% higher load factor on long-haul routes (SYD,  JFK) compared to B777s, indicating a strong preference or better algorithmic pricing on those routes.
+3.  Profitability Threshold: Flights operating below a 3.74% load factor with delays exceeding 45 minutes enter a net-negative margin, heavily impacting daily profitability.
 
 ## How to Run Locally
 1. Clone this repository.
